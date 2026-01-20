@@ -1,0 +1,6 @@
+Test Configuration Settings
+Project: Login Test Automation
+Environment: QA
+Browser: Chrome
+Timeout: 30 seconds
+Base URL: https://example.com
